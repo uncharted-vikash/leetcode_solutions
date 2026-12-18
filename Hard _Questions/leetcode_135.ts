@@ -63,3 +63,33 @@ function candy(ratings: number[]): number {
     return totalCandy;
 };
 
+
+// class Solution:
+//     def candy(self, ratings: list[int]) -> int:
+//         n = len(ratings)
+//         left_neighbor = [1]*n
+//         right_neighbor = [1]*n
+ 
+
+//         # forward traverse
+//         for i in range(n):
+//             if i > 0 and ratings[i] > ratings[i-1]:
+//                 left_neighbor[i] += left_neighbor[i-1]
+
+//         # backward traverse
+//         for j in range(n-2, -1, -1):
+//             if ratings[j] > ratings[j+1]: 
+//                 right_neighbor[j] += right_neighbor[j+1]
+        
+//         total_candy = 0
+
+//         for k in range(n):
+//             total_candy += max(left_neighbor[k] , right_neighbor[k])
+
+//         return total_candy
+
+// Time : O(3N)  ~~  O(N)
+// Space : O(2N)
+
+
+                
